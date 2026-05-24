@@ -2,4 +2,12 @@
 **/obj
 **/.vs
 **/*.user
-.vscode
+.git/
+.gitignore
+.vscode/
+Dockerfile
+docker-compose*
+.env*
+*.md
+README*
+.DS_Store

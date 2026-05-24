@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.git/
+.gitignore
+Dockerfile
+docker-compose*
+.env*
+*.md
+README*
+.DS_Store
+npm-debug.log*
